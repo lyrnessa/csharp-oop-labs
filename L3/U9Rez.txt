@@ -1,0 +1,55 @@
+Initial Data
+-------------------------------------------------------
+ Surname     Name      Bank     Account      Coefficients  
+----------------------------------------------------------
+Surname1     Name1     Bank1      Account1     0.10   0.20   0.30   0.40 
+Surname2     Name2     Bank3      Account2     0.20   0.15   0.50   0.00 
+Surname3     Name3     Bank2      Account3     0.15   0.25   0.00   0.10 
+Surname4     Name4     Bank1      Account4     0.20   0.10   0.00   0.10 
+Surname5     Name5     Bank2      Account5     0.25   0.10   0.00   0.10 
+Surname6     Name6     Bank2      Account6     0.10   0.10   0.10   0.20 
+Surname7     Name7     Bank3      Account7     0.10   0.10   0.10   0.10 
+---------------------------------------------------------
+
+Bonuses
+------------------------------------------------------------
+Surname       Name        P1 Bonus   P2 Bonus   P3 Bonus   P4 Bonus   Total
+------------------------------------------------------------
+Surname1      Name1         100.00    222.20    296.10    266.80    885.10
+Surname2      Name2         200.00    166.65    493.50        No    860.15
+Surname3      Name3         150.00    277.75        No     66.70    494.45
+Surname4      Name4         200.00    111.10        No     66.70    377.80
+Surname5      Name5         250.00    111.10        No     66.70    427.80
+Surname6      Name6         100.00    111.10     98.70    133.40    443.20
+Surname7      Name7         100.00    111.10     98.70     66.70    376.50
+------------------------------------------------------------
+
+Employees below average
+-------------------------------------------------------
+ Surname     Name      Bank     Account      Coefficients  
+----------------------------------------------------------
+Surname3     Name3     Bank2      Account3     0.15   0.25   0.00   0.10 
+Surname4     Name4     Bank1      Account4     0.20   0.10   0.00   0.10 
+Surname5     Name5     Bank2      Account5     0.25   0.10   0.00   0.10 
+Surname6     Name6     Bank2      Account6     0.10   0.10   0.10   0.20 
+Surname7     Name7     Bank3      Account7     0.10   0.10   0.10   0.10 
+---------------------------------------------------------
+
+Bank Transfers
+----------- Bank Transfers -----------
+Bank: Bank1
+Account Number -> Amount
+Account1                        885.10
+Account4                        377.80
+------------------------------------
+Bank: Bank3
+Account Number -> Amount
+Account2                        860.15
+Account7                        376.50
+------------------------------------
+Bank: Bank2
+Account Number -> Amount
+Account3                        494.45
+Account5                        427.80
+Account6                        443.20
+------------------------------------

@@ -1,0 +1,7 @@
+Digital World
+MacBook Pro; 3.8; 32; 2399.99; Apple;
+ThinkPad T14; 3.6; 16; 1499.00; Lenovo;
+ROG Strix; 4.2; 64; 2199.50; ASUS;
+HP Spectre; 3.4; 16; 1899.99; HP;
+Acer Predator; 3.9; 32; 2100.00; Acer;
+Dell XPS 13; 3.1; 8; 1399.00; Dell;

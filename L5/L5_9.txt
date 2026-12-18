@@ -1,0 +1,7 @@
+3 2 1,99
+Wsurname1 Wname1 Bank1 Account1
+Wsurname2 Wname2 Bank2 Account2
+Wsurname3 Wname3 Bank1 Account3
+1 0
+2 5
+1 6

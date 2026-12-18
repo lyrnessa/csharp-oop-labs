@@ -1,0 +1,36 @@
+
+Worker information and calculated wages
+--------------------------------------------------------------------------------
+ No.  Surname     Name        Bank        Account Number     Components  Wage (€)
+--------------------------------------------------------------------------------
+  1. Wname1     Wsurname1  Bank1        Account1            1 components, wage: €1,99
+  2. Wname2     Wsurname2  Bank2        Account2            7 components, wage: €13,93
+  3. Wname3     Wsurname3  Bank1        Account3            7 components, wage: €13,93
+--------------------------------------------------------------------------------
+
+Production data in table format (Workers: 3, Days: 2)
+         1   2
+   1.   1   0
+   2.   2   5
+   3.   1   6
+
+------------------------------------------------------------
+Summary of Analysis
+------------------------------------------------------------
+
+Most productive worker(s):
+Wname2 Wsurname2 - 7 components
+Wname3 Wsurname3 - 7 components
+
+Least productive day(s): Day 1 (Total components: 4)
+
+=== Orders List Per Bank ===
+
+Bank: Bank1
+--------------------------------------------------
+Wsurname1  Wname1     Account1        €1,99
+Wsurname3  Wname3     Account3        €13,93
+
+Bank: Bank2
+--------------------------------------------------
+Wsurname2  Wname2     Account2        €13,93

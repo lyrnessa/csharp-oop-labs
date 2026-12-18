@@ -1,0 +1,62 @@
+Initial Data
+Tech Universe
+------------------------------------------------------------------
+| Name | CPU frequency | Memory Size (GB) | Price | Manufacturer |
+------------------------------------------------------------------
+|  MacBook Air |       3.20 |         16 |    1299.99 |        Apple |
+|  ThinkPad X1 |       3.40 |         32 |    1549.50 |       Lenovo |
+| ROG Zephyrus |       4.00 |         64 |    2200.00 |         ASUS |
+|  Inspiron 15 |       2.80 |          8 |     849.00 |         Dell |
+|      HP Envy |       3.50 |         16 |    2200.00 |           HP |
+|   Acer Swift |       3.00 |         16 |    1199.00 |         Acer |
+------------------------------------------------------------------
+
+
+Tech Universe
+------------------------------------------------------------------
+| Name | CPU frequency | Memory Size (GB) | Price | Manufacturer |
+------------------------------------------------------------------
+|  MacBook Air |       3.20 |         16 |    1299.99 |        Apple |
+|  ThinkPad X1 |       3.40 |         32 |    1549.50 |       Lenovo |
+| ROG Zephyrus |       4.00 |         64 |    2200.00 |         ASUS |
+|  Inspiron 15 |       2.80 |          8 |     849.00 |         Dell |
+|      HP Envy |       3.50 |         16 |    2200.00 |           HP |
+|   Acer Swift |       3.00 |         16 |    1199.00 |         Acer |
+------------------------------------------------------------------
+
+Most expensive computer is HP Envy (2200.00)
+0 computers have a higher CPU frequency than ROG Zephyrus.
+After double memory increase of Apple computers: 
+Tech Universe
+------------------------------------------------------------------
+| Name | CPU frequency | Memory Size (GB) | Price | Manufacturer |
+------------------------------------------------------------------
+|  MacBook Air |       3.20 |         32 |    1299.99 |        Apple |
+|  ThinkPad X1 |       3.40 |         32 |    1549.50 |       Lenovo |
+| ROG Zephyrus |       4.00 |         64 |    2200.00 |         ASUS |
+|  Inspiron 15 |       2.80 |          8 |     849.00 |         Dell |
+|      HP Envy |       3.50 |         16 |    2200.00 |           HP |
+|   Acer Swift |       3.00 |         16 |    1199.00 |         Acer |
+|      HP Envy |       3.50 |         16 |    2200.00 |           HP |
+------------------------------------------------------------------
+
+
+Digital World
+------------------------------------------------------------------
+| Name | CPU frequency | Memory Size (GB) | Price | Manufacturer |
+------------------------------------------------------------------
+|  MacBook Pro |       3.80 |         96 |    2500.00 |        Apple |
+| ThinkPad T14 |       3.60 |         32 |    1400.00 |       Lenovo |
+|   HP Spectre |       3.40 |         16 |    1700.00 |           HP |
+|  Acer Aspire |       3.10 |         16 |    1100.00 |         Acer |
+|  Dell XPS 13 |       3.50 |         32 |    1800.00 |         Dell |
+------------------------------------------------------------------
+
+Digital World sells the computer with the largest memory.
+Computers in the selected frequency range [9, 1]:
+Combined Collection
+------------------------------------------------------------------
+| Name | CPU frequency | Memory Size (GB) | Price | Manufacturer |
+------------------------------------------------------------------
+------------------------------------------------------------------
+
